@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: healthlane-medical-centre
+    env: static
+    rootDir: .
+    staticPublishPath: .
+    # No build step: static HTML/CSS/JS. Render serves index.html at the root
+    # and all sub-pages (about.html, services.html, affiliates.html, contact.html)
+    # plus assets under css/, js/, and assets/.
